@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12a632" />
+    <link rel="shortcut icon" href="" type="image/x-icon" />
+    <link rel="apple-touch-icon" sizes="180x180" href="" />
+    <link rel="icon" type="image/png" sizes="32x32" href="" />
+    <link rel="icon" type="image/png" sizes="16x16" href="" />
+
+    <!-- <link rel="stylesheet" type="text/css" href="./assets/style/bootstrap.min.css" /> -->
+    <!-- <link rel="stylesheet" type="text/css" href="./assets/style/default.css" /> -->
+    <link rel="stylesheet" type="text/css" href="./assets/style/index.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <style>
+      .swiper-pagination-bullet {
+        width: 12px;
+        height: 12px;
+        background-color: #eff8f3; /* Tailwind's gray-300 */
+        border-radius: 9999px;
+        opacity: 1;
+        transition: all 0.3s ease;
+      }
+
+      .swiper-pagination-bullet-active {
+        background-color: #0b9e3f;
+        transform: scale(1.25);
+        opacity: 1;
+      }
+    </style>
+
+    <title>Home</title>
+  </head>
+  <body>
+    <div class="v-page-wrapper">
+      <section>
+        <!-- header @::start -->
+        <header id="v-header" class="bg-[#FFFFFFF2] pt-2 pb-4">
+          <div class="pt-2 w-full sm:w-11/12 2xl:w-9/12 mx-auto">
+            <div class="flex px-4 sm:px-0 items-center mx-auto">
+              <div class="w-5/6 p-0 flex m-0 items-center justify-between">
+                <figure class="p-0" role="img" title="">
+                  <a href="index.html">
+                    <img
+                      src="assets/media/logos/dark-logo.png"
+                      alt="Logo"
+                      class="h-auto max-w-full"
+                    />
+                  </a>
+                </figure>
+                <nav class="flex-grow hidden xl:block p-0">
+                  <ul class="flex gap-x-4 lg:gap-x-10 justify-center">
+                    <li>
+                      <a
+                        href="index.html"
+                        class="cursor-pointer font-medium text-sm text-gray-700 hover:text-[#027A2D] transition"
+                      >
+                        <span>Home</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        href="about.html"
+                        class="cursor-pointer font-medium text-sm text-gray-700 hover:text-[#027A2D] transition"
+                      >
+                        <span>About</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        href="#"
+                        class="cursor-pointer font-medium text-sm text-[#027A2D] transition"
+                      >
+                        <span>Services</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        href="impact.html"
+                        class="cursor-pointer font-medium text-sm text-gray-700 hover:text-[#027A2D] transition"
+                      >
+                        <span>Our Impact</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        href="partners.html"
+                        class="cursor-pointer font-medium text-sm text-gray-700 hover:text-[#027A2D] transition"
+                      >
+                        <span>Partners</span>
+                      </a>
+                    </li>
+                  </ul>
+                </nav>
+              </div>
+              <div class="w-1/5 flex items-center justify-end gap-x-5 p-0">
+                <nav class="hidden lg:flex">
+                  <ul class="flex gap-x-2.5">
+                    <li>
+                      <a
+                        href="#"
+                        class="text-sm text-white px-5 py-2.5 rounded-md transition duration-300 custom-gradient-btn"
+                      >
+                        Get started
+                      </a>
+                    </li>
+                  </ul>
+                </nav>
+                <div class="xl:hidden flex items-center">
+                  <button
+                    type="button"
+                    class="text-gray-600 hover:text-gray-800"
+                  >
+                    <!-- Mobile menu icon here -->
+                    ☰
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </header>
+        <!-- header @::end -->
+
+        <!-- hero @::start -->
+        <section class="py-8 lg:py-16">
+          <div class="w-full sm:w-11/12 2xl:w-9/12 mx-auto px-4 sm:px-0">
+            <header
+              class="flex flex-col justify-center items-center w-full xl:w-6/12 mx-auto text-center space-y-2"
+            >
+              <span class="text-[#027A2D] text-lg font-medium uppercase">
+                Revitalization
+              </span>
+
+              <h2
+                class="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-gray-900"
+              >
+                Asset Turnaround Management
+              </h2>
+            </header>
+
+            <div
+              class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start mt-12"
+            >
+              <!-- Text Content -->
+              <aside
+                class="flex flex-col justify-center items-center text-center lg:items-start lg:text-start gap-5"
+              >
+                <p class="text-gray-700 leading-relaxed">
+                  We specialize in the assessment, planning, and execution of
+                  asset turnaround programs that breathe new life into aging
+                  infrastructure. Whether it's oil and gas facilities,
+                  production platforms, or midstream assets, our strategies are
+                  tailored to restore efficiency, ensure safety, and extend
+                  operational lifespan while minimizing downtime and costs.
+                </p>
+
+                <div class="flex flex-col gap-2">
+                  <span class="text-[#027A2D] text-base font-medium uppercase">
+                    Key Benefits
+                  </span>
+                  <ul>
+                    <li class="flex items-start gap-2">
+                        <svg
+                          width="20"
+                          height="21"
+                          viewBox="0 0 24 25"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M12.352 4.45169C12.577 4.22672 12.8822 4.10034 13.2004 4.10034C13.5186 4.10034 13.8238 4.22672 14.0488 4.45169L21.2488 11.6517C21.4738 11.8767 21.6001 12.1819 21.6001 12.5001C21.6001 12.8183 21.4738 13.1235 21.2488 13.3485L14.0488 20.5485C13.8225 20.7671 13.5193 20.888 13.2047 20.8853C12.8901 20.8826 12.5891 20.7564 12.3666 20.5339C12.1441 20.3114 12.0179 20.0104 12.0152 19.6958C12.0124 19.3811 12.1334 19.078 12.352 18.8517L17.5036 13.7001H3.60039C3.28213 13.7001 2.97691 13.5737 2.75186 13.3486C2.52682 13.1236 2.40039 12.8183 2.40039 12.5001C2.40039 12.1818 2.52682 11.8766 2.75186 11.6516C2.97691 11.4265 3.28213 11.3001 3.60039 11.3001H17.5036L12.352 6.14849C12.127 5.92345 12.0006 5.61828 12.0006 5.30009C12.0006 4.98189 12.127 4.67672 12.352 4.45169Z"
+                            fill="#027A2D"
+                          />
+                        </svg>
+
+                        <span class="text-start"
+                          >Increased equipment uptime and reliability</span
+                        >
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <svg
+                          width="20"
+                          height="21"
+                          viewBox="0 0 24 25"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M12.352 4.45169C12.577 4.22672 12.8822 4.10034 13.2004 4.10034C13.5186 4.10034 13.8238 4.22672 14.0488 4.45169L21.2488 11.6517C21.4738 11.8767 21.6001 12.1819 21.6001 12.5001C21.6001 12.8183 21.4738 13.1235 21.2488 13.3485L14.0488 20.5485C13.8225 20.7671 13.5193 20.888 13.2047 20.8853C12.8901 20.8826 12.5891 20.7564 12.3666 20.5339C12.1441 20.3114 12.0179 20.0104 12.0152 19.6958C12.0124 19.3811 12.1334 19.078 12.352 18.8517L17.5036 13.7001H3.60039C3.28213 13.7001 2.97691 13.5737 2.75186 13.3486C2.52682 13.1236 2.40039 12.8183 2.40039 12.5001C2.40039 12.1818 2.52682 11.8766 2.75186 11.6516C2.97691 11.4265 3.28213 11.3001 3.60039 11.3001H17.5036L12.352 6.14849C12.127 5.92345 12.0006 5.61828 12.0006 5.30009C12.0006 4.98189 12.127 4.67672 12.352 4.45169Z"
+                            fill="#027A2D"
+                          />
+                        </svg>
+
+                        <span class="text-start"
+                          >Enhanced safety and compliance with current standards</span
+                        >
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <svg
+                          width="20"
+                          height="21"
+                          viewBox="0 0 24 25"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M12.352 4.45169C12.577 4.22672 12.8822 4.10034 13.2004 4.10034C13.5186 4.10034 13.8238 4.22672 14.0488 4.45169L21.2488 11.6517C21.4738 11.8767 21.6001 12.1819 21.6001 12.5001C21.6001 12.8183 21.4738 13.1235 21.2488 13.3485L14.0488 20.5485C13.8225 20.7671 13.5193 20.888 13.2047 20.8853C12.8901 20.8826 12.5891 20.7564 12.3666 20.5339C12.1441 20.3114 12.0179 20.0104 12.0152 19.6958C12.0124 19.3811 12.1334 19.078 12.352 18.8517L17.5036 13.7001H3.60039C3.28213 13.7001 2.97691 13.5737 2.75186 13.3486C2.52682 13.1236 2.40039 12.8183 2.40039 12.5001C2.40039 12.1818 2.52682 11.8766 2.75186 11.6516C2.97691 11.4265 3.28213 11.3001 3.60039 11.3001H17.5036L12.352 6.14849C12.127 5.92345 12.0006 5.61828 12.0006 5.30009C12.0006 4.98189 12.127 4.67672 12.352 4.45169Z"
+                            fill="#027A2D"
+                          />
+                        </svg>
+
+                        <span class="text-start"
+                          >Optimized performance through modern technologies</span
+                        >
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <svg
+                          width="20"
+                          height="21"
+                          viewBox="0 0 24 25"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M12.352 4.45169C12.577 4.22672 12.8822 4.10034 13.2004 4.10034C13.5186 4.10034 13.8238 4.22672 14.0488 4.45169L21.2488 11.6517C21.4738 11.8767 21.6001 12.1819 21.6001 12.5001C21.6001 12.8183 21.4738 13.1235 21.2488 13.3485L14.0488 20.5485C13.8225 20.7671 13.5193 20.888 13.2047 20.8853C12.8901 20.8826 12.5891 20.7564 12.3666 20.5339C12.1441 20.3114 12.0179 20.0104 12.0152 19.6958C12.0124 19.3811 12.1334 19.078 12.352 18.8517L17.5036 13.7001H3.60039C3.28213 13.7001 2.97691 13.5737 2.75186 13.3486C2.52682 13.1236 2.40039 12.8183 2.40039 12.5001C2.40039 12.1818 2.52682 11.8766 2.75186 11.6516C2.97691 11.4265 3.28213 11.3001 3.60039 11.3001H17.5036L12.352 6.14849C12.127 5.92345 12.0006 5.61828 12.0006 5.30009C12.0006 4.98189 12.127 4.67672 12.352 4.45169Z"
+                            fill="#027A2D"
+                          />
+                        </svg>
+
+                        <span class="text-start"
+                          >Extended asset life without major capital expenditure</span
+                        >
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <svg
+                          width="20"
+                          height="21"
+                          viewBox="0 0 24 25"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M12.352 4.45169C12.577 4.22672 12.8822 4.10034 13.2004 4.10034C13.5186 4.10034 13.8238 4.22672 14.0488 4.45169L21.2488 11.6517C21.4738 11.8767 21.6001 12.1819 21.6001 12.5001C21.6001 12.8183 21.4738 13.1235 21.2488 13.3485L14.0488 20.5485C13.8225 20.7671 13.5193 20.888 13.2047 20.8853C12.8901 20.8826 12.5891 20.7564 12.3666 20.5339C12.1441 20.3114 12.0179 20.0104 12.0152 19.6958C12.0124 19.3811 12.1334 19.078 12.352 18.8517L17.5036 13.7001H3.60039C3.28213 13.7001 2.97691 13.5737 2.75186 13.3486C2.52682 13.1236 2.40039 12.8183 2.40039 12.5001C2.40039 12.1818 2.52682 11.8766 2.75186 11.6516C2.97691 11.4265 3.28213 11.3001 3.60039 11.3001H17.5036L12.352 6.14849C12.127 5.92345 12.0006 5.61828 12.0006 5.30009C12.0006 4.98189 12.127 4.67672 12.352 4.45169Z"
+                            fill="#027A2D"
+                          />
+                        </svg>
+
+                        <span class="text-start"
+                          >Reduced environmental and operational risk</span
+                        >
+                    </li>
+                  </ul>
+                </div>
+              </aside>
+
+              <!-- Image -->
+              <aside>
+                <figure>
+                  <img
+                    src="./assets/media/images/vission.png"
+                    alt="Xelentera about section illustration"
+                    class="w-full h-auto object-contain"
+                  />
+                </figure>
+              </aside>
+            </div>
+          </div>
+        </section>
+        <!-- hero @::end -->
+      </section>
+      <!-- main @::body -->
+      <main class="v-main" id="v-page-main">
+        <section
+          class="py-16 mb-4"
+          style="
+            background: linear-gradient(
+              180deg,
+              #001b0a 0%,
+              #012109 50.48%,
+              #023a12 100%
+            );
+          "
+        >
+          <div
+            class="relative z-10 container mx-auto px-4 text-center max-w-3xl"
+          >
+            <h1
+              class="text-3xl sm:text-4xl lg:text-5xl text-white font-bold leading-tight mb-6"
+            >
+              Let's move your project forward. Schedule a call now
+            </h1>
+
+            <p class="text-base text-white mb-8">
+              Book a meeting to discuss how we can help you solve your energy
+              problem
+            </p>
+
+            <a
+              href="#"
+              class="inline-block px-8 py-3 text-sm text-white font-medium rounded-md transition duration-300"
+              style="
+                background: linear-gradient(90deg, #05480f 0%, #0b9e3f 100%);
+              "
+              onmouseover="this.style.background='linear-gradient(90deg, #0B9E3F 0%, #05480F 100%)'"
+              onmouseout="this.style.background='linear-gradient(90deg, #05480F 0%, #0B9E3F 100%)'"
+            >
+              Book a Meeting Now
+            </a>
+          </div>
+        </section>
+      </main>
+      <!-- main @::end -->
+      <!-- footer @::start-->
+      <footer
+        id="v-page-footer"
+        class="v-footer position-relative py-10"
+        style="
+          background: linear-gradient(
+            180deg,
+            #001b0a 0%,
+            #012109 50.48%,
+            #023a12 100%
+          );
+        "
+      >
+        <div class="w-full sm:w-11/12 2xl:w-9/12 mx-auto px-3 sm:px-0">
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-5 gap-y-8 gap-x-6 text-white"
+          >
+            <!-- Logo -->
+            <div>
+              <figure class="max-w-[100px]">
+                <img
+                  src="assets/media/logos/dark-logo.png"
+                  alt="Company Logo"
+                  class="w-full h-auto"
+                />
+              </figure>
+            </div>
+
+            <!-- Company Links -->
+            <div>
+              <h3 class="text-lg font-bold mb-4 text-[#027A2D]">Company</h3>
+              <ul class="space-y-2">
+                <li>
+                  <a href="#" class="text-sm text-gray-300 hover:text-white"
+                    >About Us</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="text-sm text-gray-300 hover:text-white"
+                    >Services</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="text-sm text-gray-300 hover:text-white"
+                    >Partners</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="text-sm text-gray-300 hover:text-white"
+                    >Contact Us</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <!-- Resources Links -->
+            <div>
+              <h3 class="text-lg font-bold mb-4 text-[#027A2D]">Services</h3>
+              <ul class="space-y-2">
+                <li>
+                  <a href="#" class="text-sm text-gray-300 hover:text-white"
+                    >Revitalization</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="text-sm text-gray-300 hover:text-white"
+                    >Orchestration</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="text-sm text-gray-300 hover:text-white"
+                    >Valorization</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="text-sm text-gray-300 hover:text-white"
+                    >Streamlining</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="md:col-span-2 xl:col-span-2">
+              <h3 class="text-lg font-bold mb-4 text-[#027A2D]">Newsletter</h3>
+              <p class="text-sm text-gray-300 mb-3">
+                Subscribe to our MailChimp newsletter and stay up to date with
+                all events coming straight to your mailbox:
+              </p>
+              <form class="mt-4">
+                <div
+                  class="flex flex-row sm:flex-row w-full bg-[#D1DED6] rounded-full p-2"
+                >
+                  <input
+                    type="email"
+                    placeholder="Your email address"
+                    class="flex-1 p-2 rounded-md bg-gray-700 text-white placeholder-gray-400 bg-transparent focus:outline-none focus:ring-none focus:border-transparent"
+                    required
+                  />
+                  <button
+                    type="submit"
+                    class="p-1 px-4 bg-green-600 text-white rounded-full hover:bg-green-700 transition duration-300 flex items-center justify-center"
+                    aria-label="Subscribe"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        fill="#fff"
+                        d="M14.707 7.293a1 1 0 1 0-1.414 1.414L15.586 11H6a1 1 0 1 0 0 2h9.586l-2.293 2.293a1 1 0 0 0 1.414 1.414l4-4a1 1 0 0 0 0-1.414z"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+      <!-- footer @::end -->
+
+      <!-- offcanvas @::start -->
+      <!-- offcanvas @::end -->
+    </div>
+
+    <script
+      type="text/javascript"
+      src="./assets/js/index.custom.js"
+      defer
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              // clifford: '#da373d',
+            },
+          },
+        },
+      };
+      const swiper = new Swiper(".mySwiper", {
+        slidesPerView: 1,
+        spaceBetween: 20,
+        loop: true,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        breakpoints: {
+          768: {
+            slidesPerView: 2,
+          },
+          1024: {
+            slidesPerView: 2,
+          },
+        },
+      });
+    </script>
+  </body>
+</html>
