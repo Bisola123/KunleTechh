@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12a632" />
+    <link rel="shortcut icon" href="" type="image/x-icon" />
+    <link rel="apple-touch-icon" sizes="180x180" href="" />
+    <link rel="icon" type="image/png" sizes="32x32" href="" />
+    <link rel="icon" type="image/png" sizes="16x16" href="" />
+
+    <!-- <link rel="stylesheet" type="text/css" href="./assets/style/bootstrap.min.css" /> -->
+    <!-- <link rel="stylesheet" type="text/css" href="./assets/style/default.css" /> -->
+    <link rel="stylesheet" type="text/css" href="./assets/style/index.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <style>
+      .swiper-pagination-bullet {
+        width: 12px;
+        height: 12px;
+        background-color: #eff8f3; /* Tailwind's gray-300 */
+        border-radius: 9999px;
+        opacity: 1;
+        transition: all 0.3s ease;
+      }
+
+      .swiper-pagination-bullet-active {
+        background-color: #0b9e3f;
+        transform: scale(1.25);
+        opacity: 1;
+      }
+    </style>
+
+    <title>Home</title>
+  </head>
+  <body>
+    <div class="v-page-wrapper">
+      <section>
+        <!-- header @::start -->
+        <header id="v-header" class="bg-[#FFFFFFF2] pt-2 pb-4">
+          <div class="pt-2 w-full sm:w-11/12 2xl:w-9/12 mx-auto">
+            <div class="flex px-4 sm:px-0 items-center mx-auto">
+              <div class="w-5/6 p-0 flex m-0 items-center justify-between">
+                <figure class="p-0" role="img" title="">
+                  <a href="index.html">
+                    <img
+                      src="assets/media/logos/dark-logo.png"
+                      alt="Logo"
+                      class="h-auto max-w-full"
+                    />
+                  </a>
+                </figure>
+                <nav class="flex-grow hidden xl:block p-0">
+                  <ul class="flex gap-x-4 lg:gap-x-10 justify-center">
+                    <li>
+                      <a
+                        href="#v-gift-card"
+                        class="cursor-pointer font-medium text-sm text-[#027A2D] transition"
+                      >
+                        <span>Home</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        href="#v-products"
+                        class="cursor-pointer font-medium text-sm text-gray-700 hover:text-[#027A2D] transition"
+                      >
+                        <span>About</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        href="#"
+                        class="cursor-pointer font-medium text-sm text-gray-700 hover:text-[#027A2D] transition"
+                      >
+                        <span>Services</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        href="#"
+                        class="cursor-pointer font-medium text-sm text-gray-700 hover:text-[#027A2D] transition"
+                      >
+                        <span>Our Impact</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        href="#"
+                        class="cursor-pointer font-medium text-sm text-gray-700 hover:text-[#027A2D] transition"
+                      >
+                        <span>Partners</span>
+                      </a>
+                    </li>
+                  </ul>
+                </nav>
+              </div>
+              <div class="w-1/5 flex items-center justify-end gap-x-5 p-0">
+                <nav class="hidden lg:flex">
+                  <ul class="flex gap-x-2.5">
+                    <li>
+                      <a
+                        href="#"
+                        class="text-sm text-white px-5 py-2.5 rounded-md transition duration-300 custom-gradient-btn"
+                      >
+                        Get started
+                      </a>
+                    </li>
+                  </ul>
+                </nav>
+                <div class="xl:hidden flex items-center">
+                  <button
+                    type="button"
+                    class="text-gray-600 hover:text-gray-800"
+                  >
+                    <!-- Mobile menu icon here -->
+                    ☰
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </header>
+        <!-- header @::end -->
+
+        <!-- hero @::start -->
+        <section
+          class="relative bg-cover bg-center bg-no-repeat text-white py-20"
+          style="background-image: url('./assets/media/images/hero-bg.jpg')"
+        >
+          <!-- Overlay -->
+          <div
+            class="absolute inset-0 z-0"
+            style="
+              background: linear-gradient(
+                184.14deg,
+                rgba(10, 25, 49, 0.8) -110.05%,
+                rgba(10, 25, 49, 0.64) -47.18%,
+                rgba(10, 25, 49, 0.48) -3.49%,
+                rgba(10, 25, 49, 0.24) 33.78%
+              );
+              backdrop-filter: blur(10px);
+              -webkit-backdrop-filter: blur(10px);
+            "
+          ></div>
+
+          <!-- Content -->
+          <div
+            class="relative z-10 container mx-auto px-4 text-center max-w-3xl"
+          >
+            <h1
+              class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-6"
+            >
+              Transforming Energy, Powering the Future
+            </h1>
+
+            <p class="text-lg sm:text-xl text-gray-300 mb-8">
+              Xelentera delivers end-to-end energy solutions empowering Africa’s
+              energy transition through innovation, resilience, and
+              sustainability.
+            </p>
+
+            <a
+              href="#"
+              class="inline-block px-8 py-3 text-sm text-white font-medium rounded-md transition duration-300"
+              style="
+                background: linear-gradient(90deg, #05480f 0%, #0b9e3f 100%);
+              "
+              onmouseover="this.style.background='linear-gradient(90deg, #0B9E3F 0%, #05480F 100%)'"
+              onmouseout="this.style.background='linear-gradient(90deg, #05480F 0%, #0B9E3F 100%)'"
+            >
+              Get a Quote
+            </a>
+          </div>
+        </section>
+
+        <!-- hero @::end -->
+      </section>
+      <!-- main @::body -->
+      <main class="v-main" id="v-page-main">
+        <section class="py-16">
+          <div
+            class="w-full sm:w-11/12 2xl:w-9/12 mx-auto text-center px-3 sm:px-0"
+          >
+            <span class="text-[#027A2D] text-lg font-medium mb-10 uppercase"
+              >Our Partners</span
+            >
+
+            <div
+              class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-8 mt-10 items-center justify-items-center"
+            >
+              <img
+                src="./assets/media/companys/maersk_tankers_logo.svg.png"
+                alt="Maersk Tankers"
+                class="h-10 object-contain"
+              />
+              <img
+                src="./assets/media/companys/baker_hughes_logo.svg.png"
+                alt="Baker Hughes"
+                class="h-10 object-contain"
+              />
+              <img
+                src="./assets/media/companys/chevron_logo.svg.png"
+                alt="Chevron"
+                class="h-10 object-contain"
+              />
+              <img
+                src="./assets/media/companys/path32810.png"
+                alt="Company Logo"
+                class="h-10 object-contain"
+              />
+              <img
+                src="./assets/media/companys/schlumberger_logo.svg.png"
+                alt="Schlumberger"
+                class="h-10 object-contain"
+              />
+              <img
+                src="./assets/media/companys/trafigura_logo.png.png"
+                alt="Trafigura"
+                class="h-10 object-contain"
+              />
+            </div>
+          </div>
+        </section>
+
+        <section class="py-16">
+          <div class="w-full sm:w-11/12 2xl:w-9/12 mx-auto px-3 sm:px-0">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+              <!-- Text Content -->
+              <aside
+                class="flex flex-col justify-center items-center text-center lg:items-start lg:text-start gap-5"
+              >
+                <span class="text-[#027A2D] text-lg font-medium uppercase">
+                  Our Partners
+                </span>
+
+                <h2
+                  class="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight"
+                >
+                  Delivering Efficiency, Safety, and Sustainability
+                </h2>
+
+                <p class="text-gray-700 leading-relaxed">
+                  Xelentera Limited delivers innovative and sustainable energy
+                  solutions across Africa. Rooted in oil and gas, we specialize
+                  in asset turnaround, gas commercialization, production
+                  architecture, and supply chain optimization. With technical
+                  expertise and strategic insight, we help clients revitalize
+                  infrastructure and boost performance—shaping Africa’s energy
+                  future through quality and trusted partnerships.
+                </p>
+
+                <div class="mt-4">
+                  <a
+                    href="#"
+                    class="inline-block text-sm text-white px-6 py-3 rounded-md transition duration-300 custom-gradient-btn"
+                  >
+                    Learn More
+                  </a>
+                </div>
+              </aside>
+
+              <!-- Image -->
+              <aside>
+                <figure>
+                  <img
+                    src="./assets/media/images/about-img.png"
+                    alt="Xelentera about section illustration"
+                    class="w-full h-auto object-contain"
+                  />
+                </figure>
+              </aside>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-16">
+          <div class="w-full sm:w-11/12 2xl:w-9/12 mx-auto px-4 sm:px-0">
+            <header
+              class="flex flex-col justify-center items-center w-full xl:w-6/12 mx-auto text-center space-y-2"
+            >
+              <span class="text-[#027A2D] text-lg font-medium uppercase">
+                Our Services
+              </span>
+
+              <h2
+                class="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-gray-900"
+              >
+                Innovative Energy Solutions You Can Trust
+              </h2>
+            </header>
+
+            <div
+              class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12 w-full"
+            >
+              <!-- Card 1 -->
+              <div
+                class="bg-[#EFF8F3] p-3 py-5 rounded-2xl shadow-sm text-center hover:shadow-md transition duration-300 relative"
+              >
+                <div
+                  class="mb-4 h-12 w-12 rounded-full flex items-center justify-center text-xl font-bold mx-auto"
+                >
+                  <img src="./assets/media/svgs/SVG.svg" alt="" />
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  <a href="">
+                    Revitalization
+                    <div class="absolute inset-0"></div>
+                  </a>
+                </h3>
+                <p class="text-gray-600 text-sm">
+                  Revitalizing aging infrastructure to restore performance and
+                  extend lifecycle.
+                </p>
+              </div>
+
+              <!-- Card 2 -->
+              <div
+                class="bg-[#EFF8F3] p-3 py-5 rounded-2xl shadow-sm text-center hover:shadow-md transition duration-300 relative"
+              >
+                <div
+                  class="mb-4 h-12 w-12 rounded-full flex items-center justify-center text-xl font-bold mx-auto"
+                >
+                  <img src="./assets/media/svgs/SVG1.svg" alt="" />
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  <a href="">
+                    Orchestration
+                    <div class="absolute inset-0"></div>
+                  </a>
+                </h3>
+                <p class="text-gray-600 text-sm">
+                  Designing smart, scalable solutions for complex production
+                  systems.
+                </p>
+              </div>
+
+              <!-- Card 3 -->
+              <div
+                class="bg-[#EFF8F3] p-3 py-5 rounded-2xl shadow-sm text-center hover:shadow-md transition duration-300 relative"
+              >
+                <div
+                  class="mb-4 h-12 w-12 rounded-full flex items-center justify-center text-xl font-bold mx-auto"
+                >
+                  <img src="./assets/media/svgs/SVG2.svg" alt="" />
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  <a href="">
+                    Valorization
+                    <div class="absolute inset-0"></div>
+                  </a>
+                </h3>
+                <p class="text-gray-600 text-sm">
+                  Designing smart, scalable solutions for complex production
+                  systems
+                </p>
+              </div>
+
+              <!-- Card 4 -->
+              <div
+                class="bg-[#EFF8F3] p-3 py-5 rounded-2xl shadow-sm text-center hover:shadow-md transition duration-300 relative"
+              >
+                <div
+                  class="mb-4 h-12 w-12 rounded-full flex items-center justify-center text-xl font-bold mx-auto"
+                >
+                  <img src="./assets/media/svgs/SVG3.svg" alt="" />
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                  <a href="">
+                    Streamlining
+                    <div class="absolute inset-0"></div>
+                  </a>
+                </h3>
+                <p class="text-gray-600 text-sm">
+                  Streamlining energy value chains for greater efficiency and
+                  impact
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-16">
+          <div class="w-full sm:w-11/12 2xl:w-9/12 mx-auto px-4 sm:px-0">
+            <header
+              class="flex flex-col justify-center items-center w-full xl:w-6/12 mx-auto text-center space-y-2"
+            >
+              <span class="text-[#027A2D] text-lg font-medium uppercase">
+                Testimonials
+              </span>
+
+              <h2
+                class="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-gray-900"
+              >
+                Why people consider us a reliable partner
+              </h2>
+            </header>
+
+            <!-- Swiper container -->
+            <div class="swiper mySwiper mt-12 pb-10">
+              <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+                  <div
+                    class="bg-[#EFF8F3] p-4 rounded-2xl shadow-sm text-center transition duration-300 relative"
+                  >
+                    <div
+                      class="mb-4 h-16 w-16 rounded-full flex items-center justify-center text-xl font-bold mx-auto overflow-hidden"
+                    >
+                      <img
+                        src="./assets/media/avatars/avatar.jpg"
+                        alt=""
+                        class="w-full h-full object-cover"
+                      />
+                    </div>
+                    <p class="text-gray-600 text-sm mb-3">
+                      This company has transformed the way we manage our oil
+                      supply chain. Their expertise in logistics and exploration
+                      is unmatched!
+                    </p>
+                    <div class="flex items-center justify-center gap-2">
+                      <div class="w-5 h-1 bg-[#0B9E3F]"></div>
+                      <h3 class="text-sm font-bold text-gray-800">
+                        John Doe, CEO of EnergyCorp
+                      </h3>
+                    </div>
+                  </div>
+                </div>
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+                  <div
+                    class="bg-[#EFF8F3] p-4 rounded-2xl shadow-sm text-center transition duration-300 relative"
+                  >
+                    <div
+                      class="mb-4 h-16 w-16 rounded-full flex items-center justify-center text-xl font-bold mx-auto overflow-hidden"
+                    >
+                      <img
+                        src="./assets/media/avatars/avatar.jpg"
+                        alt=""
+                        class="w-full h-full object-cover"
+                      />
+                    </div>
+                    <p class="text-gray-600 text-sm mb-3">
+                      This company has transformed the way we manage our oil
+                      supply chain. Their expertise in logistics and exploration
+                      is unmatched!
+                    </p>
+                    <div class="flex items-center justify-center gap-2">
+                      <div class="w-5 h-1 bg-[#0B9E3F]"></div>
+                      <h3 class="text-sm font-bold text-gray-800">
+                        John Doe, CEO of EnergyCorp
+                      </h3>
+                    </div>
+                  </div>
+                </div>
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+                  <div
+                    class="bg-[#EFF8F3] p-4 rounded-2xl shadow-sm text-center transition duration-300 relative"
+                  >
+                    <div
+                      class="mb-4 h-16 w-16 rounded-full flex items-center justify-center text-xl font-bold mx-auto overflow-hidden"
+                    >
+                      <img
+                        src="./assets/media/avatars/avatar.jpg"
+                        alt=""
+                        class="w-full h-full object-cover"
+                      />
+                    </div>
+                    <p class="text-gray-600 text-sm mb-3">
+                      This company has transformed the way we manage our oil
+                      supply chain. Their expertise in logistics and exploration
+                      is unmatched!
+                    </p>
+                    <div class="flex items-center justify-center gap-2">
+                      <div class="w-5 h-1 bg-[#0B9E3F]"></div>
+                      <h3 class="text-sm font-bold text-gray-800">
+                        John Doe, CEO of EnergyCorp
+                      </h3>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Optional Pagination Dots -->
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="py-16 mb-4"
+          style="
+            background: linear-gradient(
+              180deg,
+              #001b0a 0%,
+              #012109 50.48%,
+              #023a12 100%
+            );
+          "
+        >
+          <div
+            class="relative z-10 container mx-auto px-4 text-center max-w-3xl"
+          >
+            <h1
+              class="text-3xl sm:text-4xl lg:text-5xl text-white font-bold leading-tight mb-6"
+            >
+              Let's move your project forward. Schedule a call now
+            </h1>
+
+            <p class="text-base text-white mb-8">
+              Book a meeting to discuss how we can help you solve your energy
+              problem
+            </p>
+
+            <a
+              href="#"
+              class="inline-block px-8 py-3 text-sm text-white font-medium rounded-md transition duration-300"
+              style="
+                background: linear-gradient(90deg, #05480f 0%, #0b9e3f 100%);
+              "
+              onmouseover="this.style.background='linear-gradient(90deg, #0B9E3F 0%, #05480F 100%)'"
+              onmouseout="this.style.background='linear-gradient(90deg, #05480F 0%, #0B9E3F 100%)'"
+            >
+              Book a Meeting Now
+            </a>
+          </div>
+        </section>
+      </main>
+      <!-- main @::end -->
+      <!-- footer @::start-->
+      <footer
+        id="v-page-footer"
+        class="v-footer position-relative py-10"
+        style="
+          background: linear-gradient(
+            180deg,
+            #001b0a 0%,
+            #012109 50.48%,
+            #023a12 100%
+          );
+        "
+      >
+        <div class="w-full sm:w-11/12 2xl:w-9/12 mx-auto px-3 sm:px-0">
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-5 gap-y-8 gap-x-6 text-white"
+          >
+            <!-- Logo -->
+            <div>
+              <figure class="max-w-[100px]">
+                <img
+                  src="assets/media/logos/dark-logo.png"
+                  alt="Company Logo"
+                  class="w-full h-auto"
+                />
+              </figure>
+            </div>
+
+            <!-- Company Links -->
+            <div>
+              <h3 class="text-lg font-bold mb-4 text-[#027A2D]">Company</h3>
+              <ul class="space-y-2">
+                <li>
+                  <a href="#" class="text-sm text-gray-300 hover:text-white"
+                    >About Us</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="text-sm text-gray-300 hover:text-white"
+                    >Services</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="text-sm text-gray-300 hover:text-white"
+                    >Partners</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="text-sm text-gray-300 hover:text-white"
+                    >Contact Us</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <!-- Resources Links -->
+            <div>
+              <h3 class="text-lg font-bold mb-4 text-[#027A2D]">Services</h3>
+              <ul class="space-y-2">
+                <li>
+                  <a href="#" class="text-sm text-gray-300 hover:text-white"
+                    >Revitalization</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="text-sm text-gray-300 hover:text-white"
+                    >Orchestration</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="text-sm text-gray-300 hover:text-white"
+                    >Valorization</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="text-sm text-gray-300 hover:text-white"
+                    >Streamlining</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="md:col-span-2 xl:col-span-2">
+              <h3 class="text-lg font-bold mb-4 text-[#027A2D]">Newsletter</h3>
+              <p class="text-sm text-gray-300 mb-3">
+                Subscribe to our MailChimp newsletter and stay up to date with
+                all events coming straight to your mailbox:
+              </p>
+              <form class="mt-4">
+                <div class="flex flex-row sm:flex-row w-full bg-[#D1DED6] rounded-full p-2">
+                  <input
+                    type="email"
+                    placeholder="Your email address"
+                    class="flex-1 p-2 rounded-md bg-gray-700 text-white placeholder-gray-400 bg-transparent focus:outline-none focus:ring-none focus:border-transparent"
+                    required
+                  />
+                  <button
+                    type="submit"
+                    class="p-1 px-4 bg-green-600 text-white rounded-full hover:bg-green-700 transition duration-300 flex items-center justify-center"
+                    aria-label="Subscribe"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        fill="#fff"
+                        d="M14.707 7.293a1 1 0 1 0-1.414 1.414L15.586 11H6a1 1 0 1 0 0 2h9.586l-2.293 2.293a1 1 0 0 0 1.414 1.414l4-4a1 1 0 0 0 0-1.414z"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+      <!-- footer @::end -->
+
+      <!-- offcanvas @::start -->
+      <!-- offcanvas @::end -->
+    </div>
+
+    <script
+      type="text/javascript"
+      src="./assets/js/index.custom.js"
+      defer
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              // clifford: '#da373d',
+            },
+          },
+        },
+      };
+      const swiper = new Swiper(".mySwiper", {
+        slidesPerView: 1,
+        spaceBetween: 20,
+        loop: true,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        breakpoints: {
+          768: {
+            slidesPerView: 2,
+          },
+          1024: {
+            slidesPerView: 2,
+          },
+        },
+      });
+    </script>
+  </body>
+</html>

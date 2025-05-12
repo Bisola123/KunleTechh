@@ -1,0 +1,7 @@
+.custom-gradient-btn {
+  background: linear-gradient(90deg, #05480F 0%, #0B9E3F 100%);
+}
+
+.custom-gradient-btn:hover {
+  background: linear-gradient(90deg, #0B9E3F 0%, #05480F 100%);
+}
