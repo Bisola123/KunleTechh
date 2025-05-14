@@ -12,6 +12,7 @@
     <!-- <link rel="stylesheet" type="text/css" href="./assets/style/bootstrap.min.css" /> -->
     <!-- <link rel="stylesheet" type="text/css" href="./assets/style/default.css" /> -->
     <link rel="stylesheet" type="text/css" href="./assets/style/index.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
     <title>Home</title>
   </head>
@@ -127,11 +128,16 @@
             <header
               class="flex flex-col justify-center items-center w-full xl:w-6/12 mx-auto text-center space-y-2"
             >
-              <span class="text-[#027A2D] text-lg font-medium uppercase">
-                Valorization
-              </span>
+              <div data-aos="fade-down"
+              data-aos-delay="300">
+                <span class="text-[#027A2D] text-lg font-medium uppercase">
+                  Valorization
+                </span>
+              </div>
 
               <h2
+              data-aos="fade-up"
+              data-aos-delay="300"
                 class="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-gray-900"
               >
                 Gas Commercialization
@@ -145,7 +151,8 @@
               <aside
                 class="flex flex-col justify-center items-center text-center lg:items-start lg:text-start gap-3"
               >
-                <p class="text-gray-700 leading-relaxed">
+                <p data-aos="fade-right"
+              data-aos-delay="300" class="text-gray-700 leading-relaxed">
                   We provide end-to-end solutions that unlock the full economic
                   potential of hydrocarbon gas assets—from the wellhead to the
                   market. Our gas commercialization strategies are designed to
@@ -155,7 +162,7 @@
                   integration, we tailor each solution to align with market
                   dynamics, regulatory frameworks, and infrastructure realities.
                 </p>
-                <p class="text-gray-700 leading-relaxed">
+                <p data-aos="fade-up" class="text-gray-700 leading-relaxed">
                   By combining commercial insight with technical execution, we
                   help clients convert underutilized gas into revenue-generating
                   streams—supporting energy access, reducing emissions, and
@@ -166,7 +173,7 @@
 
               <!-- Image -->
               <aside>
-                <figure>
+                <figure data-aos="zoom-in">
                   <img
                     src="./assets/media/images/valorization.png"
                     alt="Xelentera about section illustration"
@@ -467,6 +474,7 @@
       defer
     ></script>
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = {
@@ -478,6 +486,7 @@
           },
         },
       };
+      AOS.init();
     </script>
   </body>
 </html>
