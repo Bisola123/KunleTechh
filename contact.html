@@ -27,6 +27,8 @@
       href="assets/media/favicon/favicon-16x16.png"
     />
     <link rel="shortcut icon" href="assets/media/favicon/android-chrome-192x192.png" />
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
     <!-- <link rel="stylesheet" type="text/css" href="./assets/style/bootstrap.min.css" /> -->
     <!-- <link rel="stylesheet" type="text/css" href="./assets/style/default.css" /> -->
@@ -444,7 +446,9 @@
             class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-5 gap-y-8 gap-x-6 text-white"
           >
             <!-- Logo -->
-            <div>
+            <div
+            data-aos="fade-right"
+              data-aos-delay="300">
               <figure class="max-w-[100px]">
                 <img
                   src="assets/media/logos/dark-logo.png"
@@ -455,7 +459,7 @@
             </div>
 
             <!-- Company Links -->
-            <div>
+            <div data-aos="fade-right">
               <h3 class="text-lg font-bold mb-4 text-[#027A2D]">Company</h3>
               <ul class="space-y-2">
                 <li>
@@ -490,7 +494,8 @@
             </div>
 
             <!-- Resources Links -->
-            <div>
+            <div data-aos="fade-right"
+              data-aos-delay="100">
               <h3 class="text-lg font-bold mb-4 text-[#027A2D]">Services</h3>
               <ul class="space-y-2">
                 <li>
@@ -525,7 +530,7 @@
             </div>
 
             <!-- Newsletter -->
-            <div class="md:col-span-2 xl:col-span-2">
+            <div data-aos="fade-up" class="md:col-span-2 xl:col-span-2">
               <h3 class="text-lg font-bold mb-4 text-[#027A2D]">Newsletter</h3>
               <p class="text-sm text-gray-300 mb-3">
                 Subscribe to our MailChimp newsletter and stay up to date with
@@ -677,7 +682,7 @@
       src="./assets/js/index.custom.js"
       defer
     ></script>
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = {
@@ -689,23 +694,7 @@
           },
         },
       };
-      const swiper = new Swiper(".mySwiper", {
-        slidesPerView: 1,
-        spaceBetween: 20,
-        loop: true,
-        pagination: {
-          el: ".swiper-pagination",
-          clickable: true,
-        },
-        breakpoints: {
-          768: {
-            slidesPerView: 2,
-          },
-          1024: {
-            slidesPerView: 2,
-          },
-        },
-      });
-    </script>
+      AOS.init();
+      </script>
   </body>
 </html>
