@@ -196,7 +196,7 @@
                 data-aos="fade-up"
                 class="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-gray-900"
               >
-                Our Experts, Your Partners.
+                Our Experts,Your Partners.
               </h2>
               <div class="" data-aos="fade-up" data-aos-delay="150">
                 <span
@@ -441,7 +441,7 @@
                   <input
                     type="email"
                     placeholder="Your email address"
-                    class="flex-1 p-2 rounded-md bg-gray-700 text-white placeholder-gray-400 bg-transparent focus:outline-none focus:ring-none focus:border-transparent"
+                    class="flex-1 p-2 rounded-md bg-gray-700 text-black placeholder-gray-400 bg-transparent focus:outline-none focus:ring-none focus:border-transparent"
                     required
                   />
                   <button
@@ -642,7 +642,10 @@
           });
         });
       });
-      AOS.init();
+      AOS.init({
+        duration: 1000,
+        once: true,
+      });
     </script>
   </body>
 </html>

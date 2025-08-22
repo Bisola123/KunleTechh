@@ -176,7 +176,6 @@
             </p>
           </div>
         </section>
-
         <!-- hero @::end -->
       </section>
       <!-- main @::body -->
@@ -221,6 +220,8 @@
               <div
                 data-category="residential"
                 class="project-card rounded-lg overflow-hidden shadow-md"
+                data-aos="fade-up"
+                data-aos-delay="0"
               >
                 <div class="flex flex-col gap-y-1.5">
                   <div class="aspect-video">
@@ -250,6 +251,8 @@
               <div
                 data-category="commercial"
                 class="project-card rounded-lg overflow-hidden shadow-md"
+                data-aos="fade-up"
+                data-aos-delay="100"
               >
                 <div class="flex flex-col gap-y-1.5">
                   <div class="aspect-video">
@@ -279,6 +282,8 @@
               <div
                 data-category="commercial"
                 class="project-card rounded-lg overflow-hidden shadow-md"
+                data-aos="fade-up"
+                data-aos-delay="200"
               >
                 <div class="flex flex-col gap-y-1.5">
                   <div class="aspect-video">
@@ -308,6 +313,8 @@
               <div
                 data-category="industrial"
                 class="project-card rounded-lg overflow-hidden shadow-md"
+                data-aos="fade-up"
+                data-aos-delay="300"
               >
                 <div class="flex flex-col gap-y-1.5">
                   <div class="aspect-video">
@@ -337,6 +344,8 @@
               <div
                 data-category="residential"
                 class="project-card rounded-lg overflow-hidden shadow-md"
+                data-aos="fade-up"
+                data-aos-delay="400"
               >
                 <div class="flex flex-col gap-y-1.5">
                   <div class="aspect-video">
@@ -366,6 +375,8 @@
               <div
                 data-category="industrial"
                 class="project-card rounded-lg overflow-hidden shadow-md"
+                data-aos="fade-up"
+                data-aos-delay="500"
               >
                 <div class="flex flex-col gap-y-1.5">
                   <div class="aspect-video">
@@ -650,23 +661,6 @@
           },
         },
       };
-      const swiper = new Swiper(".mySwiper", {
-        slidesPerView: 1,
-        spaceBetween: 20,
-        loop: true,
-        pagination: {
-          el: ".swiper-pagination",
-          clickable: true,
-        },
-        breakpoints: {
-          768: {
-            slidesPerView: 2,
-          },
-          1024: {
-            slidesPerView: 2,
-          },
-        },
-      });
       const tabs = document.querySelectorAll(".tab-btn");
       const projects = document.querySelectorAll(".project-card");
 
@@ -707,7 +701,10 @@
           });
         });
       });
-      AOS.init();
+      AOS.init({
+        duration: 1000,
+        once: true,
+      });
     </script>
   </body>
 </html>
