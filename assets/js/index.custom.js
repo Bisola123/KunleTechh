@@ -17,9 +17,44 @@ sidebarClose.addEventListener("click", () => {
   sidebarContent.classList.add("-translate-x-full");
 });
 
-// Optional: Close when clicking outside
+// Close when clicking outside
 sidebarOverlay.addEventListener("click", (e) => {
   if (e.target === sidebarOverlay) {
     sidebarClose.click();
   }
 });
+
+/*================ EMAIL JS ================== */
+const contactForm = document.getElementById("contact-form"),
+  contactMessage = document.getElementById("contact-message");
+// contactMessage.textContent = "Message sent successfully ✅";
+
+const sendEmail = (e) => {
+  e.preventDefault();
+
+  // serviceID - templateID - #form - publicKey
+  emailjs
+    .sendForm(
+      "service_d5pfhwb",
+      "template_mai17sj",
+      "#contact-form",
+      "XpbsMG6IqDf25vOe3"
+    )
+    .then(() => {
+      //Show sent message
+      contactMessage.textContent = 'Message sent successfully ✅';
+
+      // Remove message after five seconds
+      setTimeout(() => {
+        contactMessage.textContent = "";
+      }, 5000);
+
+      //clear input fields
+      contactForm.reset()
+    }, () => {
+      //Show error message 
+      contactMessage.textContent = 'Message not sent (service error) ❌'
+    })
+}
+
+contactForm.addEventListener("submit", sendEmail);
