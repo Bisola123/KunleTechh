@@ -35,10 +35,10 @@ const sendEmail = (e) => {
   // serviceID - templateID - #form - publicKey
   emailjs
     .sendForm(
-      "service_d5pfhwb",
-      "template_mai17sj",
+      "service_84o7ied",
+      "template_kl9o4hj",
       "#contact-form",
-      "XpbsMG6IqDf25vOe3"
+      "B9RLUb7tYuILfte9m"
     )
     .then(() => {
       //Show sent message
